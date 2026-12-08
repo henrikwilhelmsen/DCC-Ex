@@ -16,7 +16,7 @@ Repository = "https://git.hwanimation.tech/hwanimationtech/dccex"
 
 [dependency-groups]
 dev = [
-    "ty>=0.0.115",
+    "ty>=1.0.0",
     "ruff>=0.17.6",
 ]
 
